@@ -1,7 +1,7 @@
 name: Buy win
 on:
   schedule:
-    - cron: 30 8 * * 4 # every Thursday on 03:00 PM (KST)
+    - cron: 30 8 * * 3 # every Wednesday at 08:30 AM (KST)
       timezone: 'Asia/Seoul'
   workflow_dispatch:
 
